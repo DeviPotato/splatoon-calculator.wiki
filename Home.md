@@ -7,6 +7,7 @@
 
 * Show effective damage for different levels of defense up on target
 * Smarter gear list
+* Locale switcher for item names
 
 ### Todo
 
