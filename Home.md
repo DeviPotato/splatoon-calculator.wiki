@@ -9,3 +9,8 @@
 * Show effective damage for different levels of defense up on target
 * Rearrange ability selection UI
 * Smarter gear list
+
+### Todo
+
+* Refactor messy implementation of speed penalty & weapon calcs
+* Refactor gear data implementation to allow for smarter filtering
