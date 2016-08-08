@@ -14,4 +14,4 @@
 * Refactor messy implementation of speed penalty & weapon calcs
 * Clean up
 * Change gear data implementation to allow for smarter filtering
-* Performance adjustments
+* Performance adjustments (gear list is the biggest culprit right now)
