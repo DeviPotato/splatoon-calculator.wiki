@@ -1,7 +1,5 @@
 ### Known Issues
 
-* Trying to link to a build with fewer than 12 abilities equipped results in a failure to load the build
-* Does not currently check for ability conflicts on slot-restricted abilities (Cold-blooded & Ninja Squid, etc)
 * Does not currently filter out conflicting gear when a slot-restricted ability is equipped
 
 ### Planned Features
