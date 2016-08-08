@@ -11,4 +11,5 @@
 ### Todo
 
 * Refactor messy implementation of speed penalty & weapon calcs
-* Refactor gear data implementation to allow for smarter filtering
+* Clean up
+* Change gear data implementation to allow for smarter filtering
