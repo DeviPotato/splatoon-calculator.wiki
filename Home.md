@@ -1,7 +1,8 @@
 ### Known Issues
 
 * Does not currently filter out conflicting gear when a slot-restricted ability is equipped
-* Loading performance is slow--especially for Firefox browser specifically.
+* There is lag when loading complex builds from a link (i.e. with lots of different abilities)
+* Slight lag when choosing certain abilities in some cases
 
 ### Planned Features
 
