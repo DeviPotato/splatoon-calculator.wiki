@@ -1,8 +1,8 @@
 ### Known Issues
 
 * Does not currently filter out conflicting gear when a slot-restricted ability is equipped
-* There is lag when loading complex builds from a link (i.e. with lots of different abilities)
-* Slight lag when choosing certain abilities in some cases
+* There is some lag while the gear list is shown (possibly unfixable due to slow angular DOM manipulation)
+* The gear filtering doesn't differentiate between main and sub abilities
 
 ### Planned Features
 
@@ -14,4 +14,3 @@
 * Refactor messy implementation of speed penalty & weapon calcs
 * Clean up
 * Change gear data implementation to allow for smarter filtering
-* Performance adjustments (gear list is the biggest culprit right now)
