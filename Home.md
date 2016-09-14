@@ -2,7 +2,6 @@
 
 * Does not currently filter out conflicting gear when a slot-restricted ability is equipped
 * There is some lag while the gear list is shown (possibly unfixable due to slow angular DOM manipulation)
-* The gear filtering doesn't differentiate between main and sub abilities
 
 ### Planned Features
 
