@@ -22,6 +22,7 @@ The following AP estimates are based off of values from Inkipedia and the Japane
 ### Opening gambit
 * 30 AP run speed
 * 30 AP swim speed
+
 **Stacking swim or run speed on top of opening gambit can't increase movement speed past the normal cap of 57 AP.**
 
 ### Tenacity
