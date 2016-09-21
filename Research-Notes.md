@@ -29,3 +29,14 @@ The following AP estimates are based off of values from Inkipedia and the Japane
 * Since this gives special gauge generation over time, there is no AP equivalent for this benefit.
 * 20% special charge up (patch notes confirm)
  - Approximately 26 AP
+
+### Haunt
+While affected by echolocator/point sensors, haunt gives the following:
+* 20 AP defense up
+* 20 AP damage up
+* ?? run speed up
+
+### Bomb sniffer
+Bomb sniffer grants the following damage reduction:
+* Burst bombs do 20% less damage.
+* For other bombs, **if the effective damage is less than 100**, damage is reduced by 40%. Otherwise, the damage is unchanged.
