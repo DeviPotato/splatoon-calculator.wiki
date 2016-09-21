@@ -11,4 +11,6 @@
 
 * Refactor messy implementation of speed penalty & weapon calcs
 * **Clean up**
+ - Convert stats into callable functions with given parameters (this will help clean up damage calcs)
+ - Fix hacky HTML
 * Change gear data implementation to allow for smarter filtering
