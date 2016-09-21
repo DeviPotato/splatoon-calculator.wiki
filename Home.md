@@ -5,11 +5,10 @@
 
 ### Planned Features
 
-* Show effective damage for different levels of defense up on target
 * Smarter/sortable gear list
 
 ### Todo
 
 * Refactor messy implementation of speed penalty & weapon calcs
-* Clean up
+* **Clean up**
 * Change gear data implementation to allow for smarter filtering
