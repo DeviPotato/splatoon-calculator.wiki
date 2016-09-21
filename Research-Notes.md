@@ -1,0 +1,28 @@
+# Situational Abilities
+
+From what I can tell, the situational abilities grant benefits that match up with certain AP values rather than a flat %. Needs further testing to understand stacking (which will help confirm/deny these estimates).
+
+Mains are 10 AP, and subs are 3 AP. The values are equivalent to having the appropriate amount of mains and subs equipped.
+
+The following AP estimates are based off of values from Inkipedia, and need further testing to confirm.
+
+### Comeback
+* 12 AP ink saver main
+* 12 AP ink saver sub
+* 9 AP swim speed
+* 9 AP run speed
+* 38 AP special charge (wow)
+
+### Last-ditch effort
+* 12 AP ink saver main
+* 12 AP ink saver sub(? possibly between 10 and 12)
+* ?? ink recovery
+* ?? quick respawn
+
+### Opening gambit
+* 30 AP run speed
+* 30 AP swim speed
+
+### Tenacity
+* Since this gives special gauge generation over time, there is no AP equivalent for this benefit.
+* 27 AP special charge up
