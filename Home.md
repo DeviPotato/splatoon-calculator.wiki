@@ -6,6 +6,7 @@
 ### Planned Features
 
 * Smarter/sortable gear list
+* Preview situational ability effects (Comeback, Tenacity, Last-Ditch Effort, Opening Gambit)
 
 ### Todo
 
