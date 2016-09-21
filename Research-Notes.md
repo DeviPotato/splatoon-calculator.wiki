@@ -11,7 +11,7 @@ The following AP estimates are based off of values from Inkipedia, and need furt
 * 12 AP ink saver sub
 * 9 AP swim speed
 * 9 AP run speed
-* 38 AP special charge (wow)
+* 12 AP special charge
 
 ### Last-ditch effort
 * 12 AP ink saver main
