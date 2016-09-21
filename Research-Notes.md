@@ -20,11 +20,11 @@ The following AP estimates are based off of values from Inkipedia and the Japane
 * ?? quick respawn
 
 ### Opening gambit
-* 30 AP run speed
-* 30 AP swim speed
+* 30 AP run speed (patch notes confirm)
+* 30 AP swim speed (patch notes confirm)
 
 **Stacking swim or run speed on top of opening gambit can't increase movement speed past the normal cap of 57 AP.**
 
 ### Tenacity
 * Since this gives special gauge generation over time, there is no AP equivalent for this benefit.
-* 27 AP special charge up
+* 20% special charge up (patch notes confirm)
