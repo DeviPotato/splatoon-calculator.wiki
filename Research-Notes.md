@@ -16,7 +16,7 @@ The following AP estimates are based off of values from Inkipedia and the Japane
 ### Last-ditch effort
 * 12 AP ink saver main
 * 12 AP ink saver sub(? possibly between 10 and 12)
-* ?? ink recovery
+* 15(?) ink recovery
 * ?? quick respawn
 
 ### Opening gambit
