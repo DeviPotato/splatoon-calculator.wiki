@@ -4,7 +4,7 @@ From what I can tell, the situational abilities grant benefits that match up wit
 
 Mains are 10 AP, and subs are 3 AP. The values are equivalent to having the appropriate amount of mains and subs equipped.
 
-The following AP estimates are based off of values from Inkipedia, and need further testing to confirm.
+The following AP estimates are based off of values from Inkipedia and the Japanese wiki, and need further testing to confirm.
 
 ### Comeback
 * 12 AP ink saver main
