@@ -28,4 +28,4 @@ The following AP estimates are based off of values from Inkipedia and the Japane
 ### Tenacity
 * Since this gives special gauge generation over time, there is no AP equivalent for this benefit.
 * 20% special charge up (patch notes confirm)
-- Approximately 26 AP
+ - Approximately 26 AP
