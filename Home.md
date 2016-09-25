@@ -10,8 +10,7 @@
 
 ### Todo
 
-* Refactor messy implementation of speed penalty & weapon calcs
-* **Clean up**
- - Convert stats into callable functions with given parameters (this will help clean up damage calcs)
- - Fix hacky HTML
+* Refactor
+ - Refactor stats implementation to be more flexible
+ - Refactor messy implementation of speed penalty & weapon calcs
 * Change gear data implementation to allow for smarter filtering
